@@ -1,0 +1,12 @@
+- [x]  Theme: Make a theme copy (locally) and try to upload it on the web version - 09/18/2024
+- [ ]  Theme: Choose fonts and color scheme
+- [x]  Homepage: Hide the subscription button - 09/19/2024
+- [x]  Header: Hide the subscription button - 09/19/2024
+- [x]  Header: Add social media buttons and place on the right side - 09/19/2024
+- [ ]  Homepage: Change the top layout and place the photo on the right side
+- [ ]  Homepage: Add a paragraph with styles to the top layout under the header
+- [ ]  Theme: Hide the sticky subscription button
+- [ ]  Homepage: Add the header 2: Featured posts
+- [ ]  Homepage: Change styles for the post list
+- [ ]  Homepage: Make this transcription in Header https://bit.ly/3TX2e5h
+- [ ]  Custom page: Design page with custom bars for completing courses or certifications
