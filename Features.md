@@ -45,7 +45,7 @@ _So that I can provide visitors with more information about myself or the purpos
     }
     </style>
 
-    <!-- Personal bio paragraph style -->
+    <!-- Personal bio paraghraph style -->
     <style>
     .gh-homepage-personal-bio {
         font-size: var(--content-font-size);
@@ -86,6 +86,38 @@ _So that I can provide visitors with more information about myself or the purpos
         margin-top: 0.5em; /* Adds some space between the lines */
     }
     </style>
+    <!-- H2 featured posts style -->
+    <style>
+    .c-title-bar {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        margin-bottom: 40px;
+        margin-top: 40px;
+    }
+
+    .c-title-bar__title {
+        font-size: clamp(3.2rem, 2.4rem + 2.5vw, 5.2rem);
+        font-weight: 800;
+        margin: 0;
+        white-space: nowrap;
+    }
+
+    .c-title-bar__divider {
+        flex-grow: 1;
+        height: 4px;
+        background-color: #15171A;
+    }
+
+    .has-serif-font .c-title-bar__title {
+        font-family: var(--font-serif);
+    }
+
+    .has-mono-font .c-title-bar__title {
+        font-family: var(--font-mono);
+    }
+    </style>
+
 
 
 ### Option to toggle subscription form visibility on the homepage
