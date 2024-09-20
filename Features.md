@@ -1,10 +1,10 @@
-## Option to toggle subscription form visibility on the homepage
+### Option to toggle subscription form visibility on the homepage
 
-## Option to toggle subscription button and sign-in link visibility in the header
+### Option to toggle subscription button and sign-in link visibility in the header
 
-## Submitting social media profile links and social icons in the header
+### Submitting social media profile links and social icons in the header
 
-## Customizable Personal Bio to Homepage
+### Customizable Personal Bio to Homepage
 
 _As a website owner,_
 _I want to add a customizable personal bio section to my homepage,_
