@@ -17,7 +17,7 @@ P.S. Big shout out to all Solo theme creators and contributors! You're rock!
 
 ## Quick Links
 - [Features](Features)
-- [To do](To-do)
+- [To do short version](To-do-short-version)
 - [Changelog](Changelog)
 
 ## FYI
