@@ -28,21 +28,21 @@ _So that I can provide visitors with more information about myself or the purpos
 
 **Code injection**
 
-<!-- Main paraghraph style -->
-<style>
-    .gh-homepage-personal-bio {
-        font-size: var(--content-font-size);
-        line-height: 1.7;
-        font-weight: 480;
-        margin-top: 20px;
-        margin-bottom: 20px;
-    }
+`<!-- Main paraghraph style -->`
+`<style>`
+    `.gh-homepage-personal-bio {`
+        `font-size: var(--content-font-size);`
+        `line-height: 1.7;`
+        `font-weight: 480;`
+        `margin-top: 20px;`
+        `margin-bottom: 20px;`
+    `}`
 
-    .has-serif-font .gh-homepage-personal-bio {
-        font-family: var(--font-serif);
-    }
+    `.has-serif-font .gh-homepage-personal-bio {`
+        `font-family: var(--font-serif);`
+    `}`
 
-    .has-mono-font .gh-homepage-personal-bio {
-        font-family: var(--font-mono);
-    }
-</style>
+    `.has-mono-font .gh-homepage-personal-bio {`
+        `font-family: var(--font-mono);`
+    `}`
+`</style>`
