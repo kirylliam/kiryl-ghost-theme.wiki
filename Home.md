@@ -1,6 +1,6 @@
 # Kiryl's Ghost Theme
 
-Welcome to the wiki for Kiryl's custom Ghost theme.
+Welcome to the wiki for Kiryl's custom Ghost theme
 
 
 ## Quick Links
