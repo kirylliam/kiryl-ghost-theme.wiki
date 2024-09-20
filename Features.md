@@ -46,7 +46,7 @@ _So that I can provide visitors with more information about myself or the purpos
 
 ### Code injection:
 
-`    <!-- Main paraghraph style -->`
+    `<!-- Main paraghraph style -->`
     `<style>`
     `.gh-homepage-personal-bio {`
         `font-size: var(--content-font-size);`
