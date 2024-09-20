@@ -56,21 +56,21 @@ _So that I can provide visitors with more information about myself or the purpos
     }
     
     .has-serif-font .gh-homepage-personal-bio {
-        font-family: var(--font-serif);
+    font-family: var(--font-serif);
     }
-
+    
     .has-mono-font .gh-homepage-personal-bio {
         font-family: var(--font-mono);
     }
-   .gh-homepage-personal-bio a {
-        color: var(--ghost-accent-color);
-        text-decoration: underline;
+    .gh-homepage-personal-bio a {
+    color: var(--ghost-accent-color);
+    text-decoration: underline;
     }
     .gh-homepage-personal-bio a:hover {
-        opacity: 0.8;
+    opacity: 0.8;
     }
     </style>
-
+    
     <!-- H1 and key-reel style -->
     <style>
     .gh-about-primary {
