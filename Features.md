@@ -1,9 +1,3 @@
-### Option to toggle subscription form visibility on the homepage
-
-### Option to toggle subscription button and sign-in link visibility in the header
-
-### Submitting social media profile links and social icons in the header
-
 ### Customizable Personal Bio to Homepage
 
 _As a website owner,_
@@ -64,3 +58,9 @@ _So that I can provide visitors with more information about myself or the purpos
         `font-family: var(--font-mono);`
     `}`
     `</style>`
+
+### Option to toggle subscription form visibility on the homepage
+
+### Option to toggle subscription button and sign-in link visibility in the header
+
+### Submitting social media profile links and social icons in the header
