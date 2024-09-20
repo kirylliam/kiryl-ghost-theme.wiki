@@ -1,6 +1,7 @@
-# Kiryl's Ghost Theme (based on the Solo theme)
+# About
 
-Hey, it's [Kiryl](https://www.linkedin.com/in/kirylliam/)! I'm working on customization of the Solo theme (the original repo is [here](https://github.com/TryGhost/Solo)) for the [Ghost](https://ghost.org/) platform:
+Hey, it's [Kiryl](https://www.linkedin.com/in/kirylliam/)!
+I'm working on customization of the Solo theme (the original repo is [here](https://github.com/TryGhost/Solo)) for the [Ghost](https://ghost.org/) platform:
 - to learn coding
 - to learn Git and GitHub flows
 - to add features to my website
@@ -12,15 +13,12 @@ Tools I use:
 - Visual Code Studio
 - Git
 
-## Quick Links
-- [Installation Guide](Installation-Guide)
-- [Theme Customization](Theme-Customization)
-- [Features](Features)
-- [To do](To do)
-- [Changelog](Changelog)
+P.S. Big shout out to all Solo theme creators and contributors! You're rock!
 
-## About
-This theme is designed for... [brief description]
+## Quick Links
+- [Features](Features)
+- [To do](To-do)
+- [Changelog](Changelog)
 
 ## FYI
 I don't recommend using my version.
