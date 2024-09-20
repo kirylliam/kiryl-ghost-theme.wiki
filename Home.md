@@ -1,4 +1,4 @@
-Hey, it's [Kiryl](https://www.linkedin.com/in/kirylliam/) _/key-reel/_!
+Hey, it's [Kiryl](https://www.linkedin.com/in/kirylliam/) _/key-reel/_
 
 I'm working on customization of the Solo theme (the original repo is [here](https://github.com/TryGhost/Solo)) for the [Ghost](https://ghost.org/) platform:
 - to learn coding
