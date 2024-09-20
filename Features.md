@@ -44,7 +44,7 @@ _So that I can provide visitors with more information about myself or the purpos
         color: var(--color-primary);
     }
     </style>
-
+    
     <!-- Personal bio paraghraph style -->
     <style>
     .gh-homepage-personal-bio {
@@ -54,7 +54,7 @@ _So that I can provide visitors with more information about myself or the purpos
         margin-top: 20px;
         margin-bottom: 20px;
     }
-
+    
     .has-serif-font .gh-homepage-personal-bio {
         font-family: var(--font-serif);
     }
