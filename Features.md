@@ -45,7 +45,7 @@ _So that I can provide visitors with more information about myself or the purpos
     }
     </style>
 
-    <!-- Personal bio paraghraph style -->
+    <!-- Personal bio paragraph style -->
     <style>
     .gh-homepage-personal-bio {
         font-size: var(--content-font-size);
